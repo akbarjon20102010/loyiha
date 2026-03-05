@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Akbarjon | Portfolio</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      body { font-family: "Inter", sans-serif; }
+    </style>
+  </head>
+
+  <body class="bg-white text-black">
+    <div class="mx-auto max-w-[1200px] px-6 md:px-16 py-8 md:py-10">
+      <!-- NAV qismi -->
+      <nav class="flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <img src="./Images/logo_1.svg" alt="Logo" class="h-7 w-7" />
+          <h1 class="font-bold text-xl md:text-2xl">Akbarjon</h1>
+        </div>
+
+        <!-- MD dan yuqori qismi kompyutela uchun -->
+        <ul class="hidden md:flex items-center gap-10 text-sm font-medium">
+          <li><a href="#AboutMe" class="hover:underline">About Me</a></li>
+          <li><a href="#skills" class="hover:underline">Skills</a></li>
+          <li><a href="#projects" class="hover:underline">Project</a></li>
+          <li><a href="#contact" class="hover:underline">Contact Me</a></li>
+        </ul>
+
+        <div class="hidden md:block">
+          <a
+            href="#"
+            class="inline-flex items-center gap-2 rounded bg-black px-5 py-3 text-white font-semibold"
+          >
+            Resume
+            <img src="./Images/Icon_button.png" alt="" class="h-4 w-4" />
+          </a>
+        </div>
+
+        <!-- Responsive qismi mobilni uchun-->
+        <details class="relative md:hidden">
+          <summary class="list-none cursor-pointer">
+            <img src="./Images/Vector.svg" alt="Menu" class="h-6 w-6" />
+          </summary>
+
+          <ul
+            class="absolute right-0 mt-3 w-52 rounded-lg border bg-white p-2 shadow"
+          >
+            <li class="rounded px-3 py-2 hover:bg-gray-100">
+              <a href="#about">About Me</a>
+            </li>
+            <li class="rounded px-3 py-2 hover:bg-gray-100">
+              <a href="#skills">Skills</a>
+            </li>
+            <li class="rounded px-3 py-2 hover:bg-gray-100">
+              <a href="#projects">Project</a>
+            </li>
+            <li class="rounded px-3 py-2 hover:bg-gray-100">
+              <a href="#contact">Contact Me</a>
+            </li>
+
+            <li class="mt-2">
+              <a
+                href="#"
+                class="block rounded bg-black px-3 py-2 text-center text-white font-semibold"
+              >
+                Resume
+              </a>
+            </li>
+          </ul>
+        </details>
+      </nav>
+
+      <!-- Asosiy qism -->
+      <main id="about" class="mt-12 md:mt-16 flex flex-col-reverse md:flex-row items-center justify-between gap-10">
+        <!-- Left qismi -->
+        <div class="w-full md:max-w-[560px]">
+          <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">
+            Hello I’m <span class="underline">L7</span>.<br />
+            Frontend Developer<br />
+            Based In Uzbekistan.
+          </h1>
+
+          <p class="mt-6 text-sm md:text-base text-gray-700 leading-relaxed">
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut neque placeat
+            ratione quod itaque, magni architecto temporibus aliquid facere.
+            Velit debitis voluptates voluptatibus commodi eligendi doloribus laborum.
+          </p>
+
+          <div class="mt-8 flex items-center gap-4">
+            <img src="./Images/Button_1.svg" alt="Social 1" />
+            <img src="./Images/Button_2.svg" alt="Social 2" />
+            <img src="./Images/Button_3.svg" alt="Social 3" />
+            <img src="./Images/Button_4.svg" alt="Social 4" />
+          </div>
+        </div>
+
+        <!-- Right qismi rasm -->
+        <div class="w-full md:w-auto  flex justify-center md:items-center">
+          <img
+            src="./Images/Boys.svg"
+            alt="Illustration"
+            class="w-[280px] md:w-[680px] "
+          />
+        </div>
+      </main>
+
+      <!-- SKILLS -->
+      <section id="skills" class="mt-16 md:mt-24">
+        <h2 class="text-center font-extrabold text-4xl md:text-5xl">My Skills</h2>
+
+        <div class="mt-10 grid grid-cols-2 md:grid-cols-5 gap-6">
+          <!-- Skill card -->
+          <div class="border rounded-lg p-6 flex flex-col items-center gap-4">
+            <img src="./Images/icon-git.svg" alt="Git" class="h-10 w-10" />
+            <p class="font-bold">Git</p>
+          </div>
+
+          <div class="border rounded-lg p-6 flex flex-col items-center gap-4">
+            <img src="./Images/icon-javscript.svg" alt="JavaScript" class="h-10 w-10" />
+            <p class="font-bold">JavaScript</p>
+          </div>
+
+          <div class="border rounded-lg p-6 flex flex-col items-center gap-4">
+            <img src="./Images/icon-sass.svg" alt="Sass/Scss" class="h-10 w-10" />
+            <p class="font-bold">Sass/Scss</p>
+          </div>
+
+          <div class="border rounded-lg p-6 flex flex-col items-center gap-4">
+            <img src="./Images/icon-nest.svg" alt="Nest.js" class="h-10 w-10" />
+            <p class="font-bold">Nest.js</p>
+          </div>
+
+          <div class="border rounded-lg p-6 flex flex-col items-center gap-4">
+            <img src="./Images/icon-storybook.svg" alt="Storybook" class="h-10 w-10" />
+            <p class="font-bold">Storybook</p>
+          </div>
+          <div class="border rounded-lg p-6 flex flex-col items-center gap-4">
+            <img src="./Images/icon-javscript.svg" alt="Git" class="h-10 w-10" />
+            <p class="font-bold">JavaScript</p>
+          </div>
+
+          <div class="border rounded-lg p-6 flex flex-col items-center gap-4">
+            <img src="./Images/icon-git.svg" alt="JavaScript" class="h-10 w-10" />
+            <p class="font-bold">Git</p>
+          </div>
+
+          <div class="border rounded-lg p-6 flex flex-col items-center gap-4">
+            <img src="./Images/icon-nest.svg" alt="Sass/Scss" class="h-10 w-10" />
+            <p class="font-bold">Nest.js</p>
+          </div>
+
+          <div class="border rounded-lg p-6 flex flex-col items-center gap-4">
+            <img src="./Images/icon-sass.svg" alt="Nest.js" class="h-10 w-10" />
+            <p class="font-bold">Sass/Scss</p>
+          </div>
+
+          <div class="border rounded-lg p-6 flex flex-col items-center gap-4">
+            <img src="./Images/icon-storybook.svg" alt="Storybook" class="h-10 w-10" />
+            <p class="font-bold">Storybook</p>
+          </div>
+
+          
+        </div>
+      </section>
+
+      <!-- Keyingi co'delar shu sectionlarga yozilishi garak -->
+       <section id="AboutMe" class="mt-24 flex flex-col md:flex-row">
+        <img src="Images/About_boy.svg" alt="">
+        <div class="gap-15 items-center ml-22">
+          <h1 class="font-bold text-5xl mb-9">About Me </h1>
+          <p>
+            I'm a passionate, self-proclaimed designer who specializes in full stack 
+           development (React.js & Node.js). I am very enthusiastic about bringing the 
+           technical and visual aspects of digital products to life. User experience p1xer 
+           perrect design, and writing clear, readable, highly pertormant code matters to me. <br><br>
+
+           I began my journey as a web developer in 2015, and since then, I've continued to 
+           grow and evolve as a developer, taking on new challenges and learning the latest 
+           technologies along the way. Now, in my early thirties, 7 years after starting my
+            web development journey, I'm building cutting-edge web applications using modern
+             technologies such as Next.js, TypeScript, Nestjs, Tailwindess, Supabase and much more. <br><br>
+             When 1'm not in full-on developer mode, you can fnd me hovering around on twitter or on
+             indie hacker, witnessing the journey of early startups or enjoying some free time. You
+             can follow me on Twitter where I share tech-related bites and build in public,
+              or you can follow me on 
+              GitHub<br><br>
+
+          </p>
+        </div>
+       </section>
+      <section id="projects" class="mt-24 bg-black text-white py-20 px-6 md:px-16 rounded-3xl">
+
+  <!-- Title -->
+  <h2 class="text-4xl md:text-5xl font-extrabold mb-16">
+    My <span class="text-gray-400">Projects</span>
+  </h2>
+
+  <!-- Project 1 -->
+  <div class="grid md:grid-cols-2 gap-12 items-center mb-24">
+    <div>
+      <img src="./Images/Project_1.svg" 
+           alt="Project 1"
+           class="rounded-2xl shadow-xl">
+    </div>
+
+    <div>
+      <h3 class="text-5xl font-bold text-gray-600 mb-4">01</h3>
+      <h4 class="text-2xl font-semibold mb-4">
+        Crypto Screener Application
+      </h4>
+      <p class="text-gray-400 leading-relaxed mb-6">
+        A modern crypto dashboard that allows users to track live prices,
+        analyze market trends and monitor coins in real time.
+      </p>
+
+      <a href="#" class="inline-flex items-center gap-2 hover:text-gray-400 transition">
+        View Project ↗
+      </a>
+    </div>
+  </div>
+
+  <!-- Project 2 -->
+  <div class="grid md:grid-cols-2 gap-12 items-center mb-24">
+    
+    <div class="order-2 md:order-1">
+      <h3 class="text-5xl font-bold text-gray-600 mb-4">02</h3>
+      <h4 class="text-2xl font-semibold mb-4">
+        Ecommerce Website
+      </h4>
+      <p class="text-gray-400 leading-relaxed mb-6">
+        A stylish ecommerce template for fashion brands with smooth
+        animations and responsive layout.
+      </p>
+
+      <a href="#" class="inline-flex items-center gap-2 hover:text-gray-400 transition">
+        View Project ↗
+      </a>
+    </div>
+
+    <div class="order-1 md:order-2">
+      <img src="./Images/Project_2.svg" 
+           alt="Project 2"
+           class="rounded-2xl shadow-xl">
+    </div>
+  </div>
+
+  <!-- Project 3 -->
+  <div class="grid md:grid-cols-2 gap-12 items-center">
+    <div>
+      <img src="./Images/Project_3.svg" 
+           alt="Project 3"
+           class="rounded-2xl shadow-xl">
+    </div>
+
+    <div>
+      <h3 class="text-5xl font-bold text-gray-600 mb-4">03</h3>
+      <h4 class="text-2xl font-semibold mb-4">
+        Portfolio Website
+      </h4>
+      <p class="text-gray-400 leading-relaxed mb-6">
+        A clean and modern personal portfolio website built with
+        Tailwind CSS and responsive design principles.
+      </p>
+
+      <a href="#" class="inline-flex items-center gap-2 hover:text-gray-400 transition">
+        View Project ↗
+      </a>
+    </div>
+  </div>
+
+</section>
+      <section id="contact" class="mt-24"></section>
+              </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIAL SECTION -->
+    <section id="testimonial" class="mt-24 py-20 bg-gray-100 rounded-3xl">
+      <div class="max-w-6xl mx-auto px-6 md:px-16 text-center">
+
+        <h2 class="text-3xl md:text-4xl font-bold mb-12">
+          My <span class="text-black">Testimonial</span>
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-8">
+
+          <!-- Card 1 -->
+          <div class="bg-white p-8 rounded-2xl shadow-md">
+            <img src="https://i.pravatar.cc/100?img=1"
+                 class="w-20 h-20 mx-auto rounded-full mb-6" />
+            <p class="text-gray-600 text-sm mb-6 leading-relaxed">
+              I recently had the pleasure of working with this designer.
+              Amazing experience and very professional.
+            </p>
+            <h4 class="font-semibold">Eren Shah</h4>
+            <p class="text-gray-400 text-sm">Designer</p>
+          </div>
+
+          <!-- Card 2 (Middle Black) -->
+          <div class="bg-black text-white p-8 rounded-2xl shadow-xl">
+            <img src="https://i.pravatar.cc/100?img=2"
+                 class="w-20 h-20 mx-auto rounded-full mb-6" />
+            <p class="text-gray-300 text-sm mb-6 leading-relaxed">
+              Creative ideas, clean design and fast delivery.
+              Highly recommended for modern UI projects.
+            </p>
+            <h4 class="font-semibold">Flora Sheen</h4>
+            <p class="text-gray-400 text-sm">UI Designer</p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="bg-white p-8 rounded-2xl shadow-md">
+            <img src="https://i.pravatar.cc/100?img=3"
+                 class="w-20 h-20 mx-auto rounded-full mb-6" />
+            <p class="text-gray-600 text-sm mb-6 leading-relaxed">
+              Communication was great and the final result exceeded expectations.
+              I enjoyed working together.
+            </p>
+            <h4 class="font-semibold">Eren Shah</h4>
+            <p class="text-gray-400 text-sm">Designer</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="mt-24"></section>
+    <!-- CONTACT SECTION -->
+<section id="contact" class="mt-24 bg-gray-100 rounded-3xl py-20">
+  <div class="max-w-6xl mx-auto px-6 md:px-16 grid md:grid-cols-2 gap-12 items-center">
+
+    <!-- LEFT FORM -->
+    <div>
+      <form class="space-y-4">
+        <input type="text" placeholder="Your name"
+          class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-black">
+
+        <input type="email" placeholder="Email"
+          class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-black">
+
+        <input type="text" placeholder="Your website (if exists)"
+          class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-black">
+
+        <textarea placeholder="How can I help?"
+          class="w-full border border-gray-300 rounded-lg px-4 py-3 h-32 focus:outline-none focus:ring-2 focus:ring-black"></textarea>
+
+        <button type="submit"
+          class="bg-black text-white px-6 py-3 rounded-lg hover:bg-gray-800 transition">
+          Get In Touch
+        </button>
+      </form>
+    </div>
+
+    <!-- RIGHT TEXT -->
+    <div>
+      <h2 class="text-3xl md:text-4xl font-bold mb-6">
+        Let’s talk for <br>
+        <span class="text-black">Something special</span>
+      </h2>
+
+      <p class="text-gray-600 mb-6 leading-relaxed">
+        I seek to push the limits of creativity to create high-engaging,
+        user-friendly, and memorable interactive experiences.
+      </p>
+
+      <p class="font-semibold">youremail@gmail.com</p>
+      <p class="text-gray-500">1234567890</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-black text-white py-6 mt-12">
+  <div class="max-w-6xl mx-auto px-6 md:px-16 flex justify-between items-center text-sm">
+    <p>Personal</p>
+    <p>© 2019–2025 Personal | Made with ❤️</p>
+  </div>
+</footer>
+    </div>  
+  </body>
+</html>
